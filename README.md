@@ -6,9 +6,9 @@
 [![Location](https://img.shields.io/badge/Location-Waltham%20%2F%20Bedford%2C%20MA-6c63ff?style=flat-square)](https://github.com/sheshisheri-hi)
 [![Site](https://img.shields.io/badge/Site-sheshisheri--hi.github.io-2ea44f?style=flat-square)](https://sheshisheri-hi.github.io/)
 
-**Architecture Director / Cloud & Application Architect** · ~23 years across engineering and architecture.
+**Architecture Director / Cloud & AI Architect** · 20+ years across engineering and architecture.
 
-I design cloud and application architectures that deliver business value and hold up in production, across cloud platforms, application modernization, security, and operability. AI is one part of that work, used where it fits. I help teams choose the simplest architecture that fits the problem, and carry it from the first pilot through production.
+I design cloud and AI architectures that deliver business value and hold up in production—across cloud platforms, application modernization, security, and operability. I help teams choose the simplest architecture that fits the problem, using AI where it adds real value, and carry it from the first pilot through production.
 
 ---
 
@@ -55,10 +55,11 @@ Tools matter, but they come after the decision. This is the working set behind t
 
 ## Certifications & continuous learning
 
-- **Microsoft Azure Solutions Architect** — cloud design and delivery at scale
+- **Microsoft Certified: Azure Solutions Architect Expert** — cloud design and delivery at scale
 - **Microsoft Certified: Azure Security Engineer Associate** — cloud security posture, identity, and protection of workloads and data
+- **Microsoft Certified: Azure Developer Associate** — cloud-native application engineering on Azure
+- **Additional credentials:** Apache Druid Ingestion & Data Modeling · Certified Scrum Product Owner (CSPO) · INS 21 (Property & Liability Insurance Principles) · INS 22 (Personal Insurance)
 - Certifications are a baseline; I keep current on practice rather than treating badges as the whole story.
-- Continuous exploration of cloud platforms, purpose-built data architecture, AI governance, and production security trade-offs
 
 ---
 
@@ -69,7 +70,7 @@ High-level only. Details and timeline live on [LinkedIn](https://www.linkedin.co
 | Role | Focus |
 |------|--------|
 | **Architecture Director / Cloud Application Architect** — Aspen Technology | Leading architecture and engineering for cloud application platforms |
-| **Head of Technology and Architecture** — Genworth Financial / CareScout | Technology leadership and architecture ownership |
+| **Senior Solutions Architect** — Genworth Financial / CareScout | Solutions architecture and technology leadership |
 | **Technology Lead / Technology Architect** — Infosys | Enterprise architecture and delivery |
 | **Senior Software Engineer** — Lionbridge | Earlier software engineering and engineering leadership |
 
