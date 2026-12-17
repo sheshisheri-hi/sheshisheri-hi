@@ -106,6 +106,12 @@ More on my profile: [github.com/sheshisheri-hi](https://github.com/sheshisheri-h
 
 ---
 
+## Writing & contributions
+
+- **[Hello Insurance](https://helloinsurance.substack.com)** — Co-authored insurance domain and core systems guides with a former colleague, including [Insurance Systems](https://github.com/hello-insurance/blog-dev/blob/main/src/content/blog/insurance-systems.md) and [Insurance 101](https://github.com/hello-insurance/blog-dev/blob/main/src/content/blog/insurance-101.md) (covering Underwriting, Policy Admin, Claims, Producer, and Actuarial systems).
+
+---
+
 ## Connect
 
 - **LinkedIn:** [linkedin.com/in/sheshi-sheri-86406615](https://www.linkedin.com/in/sheshi-sheri-86406615)
