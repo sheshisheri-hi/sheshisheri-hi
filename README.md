@@ -6,9 +6,9 @@
 [![Location](https://img.shields.io/badge/Location-Waltham%20%2F%20Bedford%2C%20MA-6c63ff?style=flat-square)](https://github.com/sheshisheri-hi)
 [![Site](https://img.shields.io/badge/Site-sheshisheri--hi.github.io-2ea44f?style=flat-square)](https://sheshisheri-hi.github.io/)
 
-**Director, Cloud Application Architecture** · Director-level cloud and AI application architect · ~23 years across engineering and architecture.
+**Architecture Director / Cloud & Application Architect** · ~23 years across engineering and architecture.
 
-I help teams decide **what to build, and whether AI belongs in it at all**, then design cloud and AI architectures that stay secure, operable, and affordable from the first pilot through production.
+I design cloud and application architectures that deliver business value and hold up in production, across cloud platforms, application modernization, security, and operability. AI is one part of that work, used where it fits. I help teams choose the simplest architecture that fits the problem, and carry it from the first pilot through production.
 
 ---
 
@@ -22,12 +22,10 @@ I'm a hands-on, polyglot technologist who connects stack, platform, and systems.
 
 ## How I approach architecture
 
-- **Start with the business case.** I ask who the users are, what the current process costs, what constraints apply, and how success will be measured before I pick a technology.
-- **Check whether AI is needed at all.** If a deterministic rule, workflow, or search solves the problem more reliably and cheaply, that's the recommendation. AI earns its place when the problem really needs language understanding, reasoning, or generation.
-- **Compare options and record the decision.** Build vs. buy, managed vs. custom, agentic vs. deterministic: I write down the trade-offs, why one option won, and which risks remain.
-- **Design for governance from the start.** Identity, least privilege, permission-aware data access, protection of sensitive data, prompt-injection defenses, human escalation paths, and audit trails.
-- **Evaluate before scaling.** Quality, relevance, latency, safety, reliability, and cost per successful interaction, each with a threshold agreed up front.
-- **Roll out in phases.** A controlled pilot with clear exit criteria, then production, with an operating model that covers day-two operations and cost (TCO).
+1. **Business case & fit.** I ask who the users are, what the current process costs, what constraints apply, and how success will be measured. Then I choose the simplest architecture that fits, whether that's a rule, a workflow, search, or AI.
+2. **Recorded options & trade-offs.** Build vs. buy, managed vs. custom, agentic vs. deterministic: I write down the trade-offs, why one option won, and which risks remain.
+3. **Governance & security by design.** Identity, least privilege, permission-aware data access, protection of sensitive data, prompt-injection defenses, human escalation paths, and audit trails.
+4. **Evaluation & phased rollout.** Quality, relevance, latency, safety, reliability, and cost per successful interaction, each with a threshold agreed up front. Then a controlled pilot with clear exit criteria, and an operating model that covers day-two operations and cost (TCO).
 
 ---
 
@@ -58,7 +56,8 @@ Tools matter, but they come after the decision. This is the working set behind t
 ## Certifications & continuous learning
 
 - **Microsoft Azure Solutions Architect** — cloud design and delivery at scale
-- **Cloud security** — ongoing learning, including Azure Security Engineer–oriented topics. I treat certifications as a baseline and keep current on practice.
+- **Microsoft Certified: Azure Security Engineer Associate** — cloud security posture, identity, and protection of workloads and data
+- Certifications are a baseline; I keep current on practice rather than treating badges as the whole story.
 - Continuous exploration of cloud platforms, purpose-built data architecture, AI governance, and production security trade-offs
 
 ---
@@ -69,11 +68,10 @@ High-level only. Details and timeline live on [LinkedIn](https://www.linkedin.co
 
 | Role | Focus |
 |------|--------|
-| **Director, Cloud Application Architecture** | Leading architecture & engineering for cloud application platforms |
-| **Head of Technology and Architecture** — CareScout | Technology leadership and architecture ownership |
-| **Technology Architect** — Infosys | Enterprise architecture and delivery |
-| Earlier engineering leadership | Including **Lionbridge** |
-| **Co-founder / technology lead** — Medintu | Early online on-demand consultation platform |
+| **Architecture Director / Cloud Application Architect** — Aspen Technology | Leading architecture and engineering for cloud application platforms |
+| **Head of Technology and Architecture** — Genworth Financial / CareScout | Technology leadership and architecture ownership |
+| **Technology Lead / Technology Architect** — Infosys | Enterprise architecture and delivery |
+| **Senior Software Engineer** — Lionbridge | Earlier software engineering and engineering leadership |
 
 ---
 
@@ -81,13 +79,13 @@ High-level only. Details and timeline live on [LinkedIn](https://www.linkedin.co
 
 The repositories below are **personal portfolio and reference work**. They are separate from my employment experience. Each one explores an architectural problem and the design or governance decision behind it.
 
-Public repositories pinned on GitHub, in order:
+Featured portfolio case studies:
 
 | Repo | Architectural problem it explores |
 |------|-----------------------------------|
 | [AgenticConductor](https://github.com/sheshisheri-hi/AgenticConductor) | **Governed multi-agent workflows.** A YAML-driven orchestration kernel where a filter drops noise before any LLM call, stages can proceed, block, or escalate, plan mode stops before any change is made, and every decision goes to an append-only audit trail. Proof of concept. |
 | [ai-system-testing-showcase](https://github.com/sheshisheri-hi/ai-system-testing-showcase) | **Evaluating an AI system before trusting it.** A quality pipeline for an HR Policy Copilot (RAG) that starts with deterministic, offline checks and adds schema validation, security red-teaming, semantic evaluation, guardrails, drift, performance, and cost gates. Includes ADRs. |
-| [conductor-sample-app](https://github.com/sheshisheri-hi/conductor-sample-app) | **A controlled test target for agent-driven remediation.** A sample app with intentional security and code-quality findings, used to test how Conductor agents analyze issues, plan fixes, and open PRs. Not for production use. |
+| [practical-ai-search-data-architecture](https://github.com/sheshisheri-hi/practical-ai-search-data-architecture) | **Choosing AI-ready search and data stores.** A book draft that compares options, includes "when not to use a vector database," and gives decision playbooks by organization size. |
 | [mcp-ui-app-showcase](https://github.com/sheshisheri-hi/mcp-ui-app-showcase) | **Where the user interface should live in AI apps.** An MCP Apps reference implementation with multi-server orchestration, plus guidance on choosing between in-chat UI, headless tools, and a full web application. |
 | [token-optimizer](https://github.com/sheshisheri-hi/token-optimizer) | **Controlling the cost of AI coding agents.** A toolkit (Copilot Slim) that trims verbose tool output and always-on context before it reaches the model in Cursor and GitHub Copilot. |
 | [agent-harbor](https://github.com/sheshisheri-hi/agent-harbor) | **Identity and control for agents that take actions.** An educational security control plane with identity, namespaces, an RBAC gateway, audit trails, and a kill switch, shown on a fictional insurance-claims workflow. |
@@ -102,7 +100,7 @@ Public repositories pinned on GitHub, in order:
 | [mcp-call-attestation-lite](https://github.com/sheshisheri-hi/mcp-call-attestation-lite) | **Proving which tool call actually ran.** Pins the tool menu, attests each call, and keeps a hash-linked audit trail for MCP tool calls. |
 | [mcp-atsa-admission](https://github.com/sheshisheri-hi/mcp-atsa-admission) | **Deciding which tool servers an agent may trust.** Verifies a signed clearance before an MCP server is admitted, separately from per-tool authorization. |
 | [mcp-discovery-sanitizer](https://github.com/sheshisheri-hi/mcp-discovery-sanitizer) | **Not trusting discovery data by default.** Filters poisoned or oversized MCP discovery responses before agents treat them as instructions. |
-| [practical-ai-search-data-architecture](https://github.com/sheshisheri-hi/practical-ai-search-data-architecture) | **Choosing AI-ready search and data stores.** A book draft that compares options, includes "when not to use a vector database," and gives decision playbooks by organization size. |
+| [conductor-sample-app](https://github.com/sheshisheri-hi/conductor-sample-app) | **A controlled test target for agent-driven remediation.** A sample app with intentional security and code-quality findings, used to test how Conductor agents analyze issues, plan fixes, and open PRs. Not for production use. |
 
 More on my profile: [github.com/sheshisheri-hi](https://github.com/sheshisheri-hi) · personal site: [sheshisheri-hi.github.io](https://sheshisheri-hi.github.io/)
 
