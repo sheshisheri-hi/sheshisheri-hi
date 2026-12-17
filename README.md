@@ -6,56 +6,66 @@
 [![Location](https://img.shields.io/badge/Location-Waltham%20%2F%20Bedford%2C%20MA-6c63ff?style=flat-square)](https://github.com/sheshisheri-hi)
 [![Site](https://img.shields.io/badge/Site-sheshisheri--hi.github.io-2ea44f?style=flat-square)](https://sheshisheri-hi.github.io/)
 
-**Director, Cloud Application Architecture** · ~23 years across engineering and architecture · cloud modernization, security-minded design, and polyglot delivery.
+**Director, Cloud Application Architecture** · Director-level cloud and AI application architect · ~23 years across engineering and architecture.
+
+I help teams decide **what to build, and whether AI belongs in it at all**, then design cloud and AI architectures that stay secure, operable, and affordable from the first pilot through production.
 
 ---
 
 ## About
 
-I focus on cloud adoption and modernization — designing application and platform architectures that hold up in production. I'm a **purpose-built database expert**, matching relational, document, key-value, graph, and analytics data stores to workload patterns for modernization and cloud architectures. Security and operability are first-class concerns, from the first sketch through delivery and day-two operations.
+I design application and platform architectures that hold up in production. My work covers application modernization, cloud hosting, DevOps, AI agents and AI apps, purpose-built databases, and cloud security. I'm a **purpose-built database expert**: I match relational, document, key-value, graph, and analytics stores to the workload, instead of forcing every workload into one store.
 
-I'm a hands-on, polyglot technologist who connects stack, platform, and systems, and I'm always learning. Based in the **Waltham / Bedford, Massachusetts** area.
+I'm a hands-on, polyglot technologist who connects stack, platform, and systems. Security, operability, and cost are design inputs for me, not checks at the end. Based in the **Waltham / Bedford, Massachusetts** area.
+
+---
+
+## How I approach architecture
+
+- **Start with the business case.** I ask who the users are, what the current process costs, what constraints apply, and how success will be measured before I pick a technology.
+- **Check whether AI is needed at all.** If a deterministic rule, workflow, or search solves the problem more reliably and cheaply, that's the recommendation. AI earns its place when the problem really needs language understanding, reasoning, or generation.
+- **Compare options and record the decision.** Build vs. buy, managed vs. custom, agentic vs. deterministic: I write down the trade-offs, why one option won, and which risks remain.
+- **Design for governance from the start.** Identity, least privilege, permission-aware data access, protection of sensitive data, prompt-injection defenses, human escalation paths, and audit trails.
+- **Evaluate before scaling.** Quality, relevance, latency, safety, reliability, and cost per successful interaction, each with a threshold agreed up front.
+- **Roll out in phases.** A controlled pilot with clear exit criteria, then production, with an operating model that covers day-two operations and cost (TCO).
 
 ---
 
 ## Focus
 
-- **Cloud adoption & modernization** — Azure-centric application and platform architecture, microservices, Kubernetes, and data platforms
-- **Purpose-built databases** — matching relational, document, key-value, graph, and analytics stores to workload patterns
-- **Security & operability** — cloud security posture, threat-aware design, observability, and reliable production systems
-- **Architecture & delivery** — pragmatic trade-offs from the first sketch through day-two operations
-- **AI / ML pipelines & agent systems** — practical patterns for reliable, testable AI-assisted systems
-- **Full-stack & polyglot craft** — hands-on Python, .NET, JavaScript/TypeScript, and more as needed
+- **Cloud adoption & modernization** — application and platform architecture, re-platforming legacy systems without rewrites for their own sake, and cloud hosting that teams can operate
+- **AI agents & AI apps** — deciding where AI adds value, and designing governed agent, RAG, and evaluation patterns with human oversight
+- **Purpose-built databases & data architecture** — matching data stores, search, and retrieval to workload and access needs
+- **Security & compliance readiness** — threat-aware design, secure SDLC, cloud security posture, and software supply-chain and regulatory readiness
+- **Architecture governance & delivery** — decision records, platform standards, and DevOps practices that carry a design from pilot to production
 
 ---
 
-## Stack
+## Technical foundation
 
-| Area | Tools & practices |
-|------|-------------------|
-| Cloud | Microsoft Azure, cloud-native patterns, IaC-minded delivery |
-| Platforms | Kubernetes, microservices, APIs, data management, purpose-built databases |
+Tools matter, but they come after the decision. This is the working set behind the choices above.
+
+| Area | What I work with |
+|------|------------------|
+| Cloud & platforms | Microsoft Azure, AWS, Kubernetes, microservices, APIs, infrastructure as code |
+| Data | Purpose-built databases, relational and NoSQL stores, search and retrieval for AI workloads |
 | Languages | Python, .NET / C#, JavaScript/TypeScript, and more as needed |
-| AI / agents | ML pipelines, RAG/testing showcases, MCP security samples |
-| Practices | Architecture reviews, threat-aware design, CI/CD, observability |
-
-```text
-Azure · Kubernetes · Microservices · Purpose-built Databases · Python · .NET · AI/ML · MCP · Cloud Security
-```
+| AI & agents | LLM/RAG applications, agent workflows, MCP integrations, AI evaluation and testing |
+| Practices | Architecture reviews and ADRs, threat-aware design, CI/CD, observability, cost awareness |
 
 ---
 
 ## Certifications & continuous learning
 
 - **Microsoft Azure Solutions Architect** — cloud design and delivery at scale
-- **Cloud security** — ongoing learning including Azure Security Engineer–oriented topics (certifications and practice evolve; I stay current rather than treating badges as the whole story)
-- Continuous exploration of cloud platforms, purpose-built data architecture, and production security trade-offs
+- **Cloud security** — ongoing learning, including Azure Security Engineer–oriented topics. I treat certifications as a baseline and keep current on practice.
+- Continuous exploration of cloud platforms, purpose-built data architecture, AI governance, and production security trade-offs
 
 ---
 
 ## Experience highlights
 
-High-level only — details and timeline live on [LinkedIn](https://www.linkedin.com/in/sheshi-sheri-86406615).
+High-level only. Details and timeline live on [LinkedIn](https://www.linkedin.com/in/sheshi-sheri-86406615).
 
 | Role | Focus |
 |------|--------|
@@ -67,18 +77,32 @@ High-level only — details and timeline live on [LinkedIn](https://www.linkedin
 
 ---
 
-## Pinned on GitHub
+## Portfolio architecture case studies & reference implementations
+
+The repositories below are **personal portfolio and reference work**. They are separate from my employment experience. Each one explores an architectural problem and the design or governance decision behind it.
 
 Public repositories pinned on GitHub, in order:
 
-| Repo | What it is |
-|------|------------|
-| [AgenticConductor](https://github.com/sheshisheri-hi/AgenticConductor) | Agentic workflow orchestration showcase (Python) |
-| [ai-system-testing-showcase](https://github.com/sheshisheri-hi/ai-system-testing-showcase) | Learning showcase: AI system testing pipeline for an HR Policy Copilot (RAG) (Python) |
-| [conductor-sample-app](https://github.com/sheshisheri-hi/conductor-sample-app) | Sample app with intentional issues for Conductor multi-agent workflows (Python) |
-| [mcp-ui-app-showcase](https://github.com/sheshisheri-hi/mcp-ui-app-showcase) | MCP UI application showcase (JavaScript) |
-| [token-optimizer](https://github.com/sheshisheri-hi/token-optimizer) | Token optimization tools and patterns (Go) |
-| [agent-harbor](https://github.com/sheshisheri-hi/agent-harbor) | AgentHarbor educational AI agent security control plane showcase (Python) |
+| Repo | Architectural problem it explores |
+|------|-----------------------------------|
+| [AgenticConductor](https://github.com/sheshisheri-hi/AgenticConductor) | **Governed multi-agent workflows.** A YAML-driven orchestration kernel where a filter drops noise before any LLM call, stages can proceed, block, or escalate, plan mode stops before any change is made, and every decision goes to an append-only audit trail. Proof of concept. |
+| [ai-system-testing-showcase](https://github.com/sheshisheri-hi/ai-system-testing-showcase) | **Evaluating an AI system before trusting it.** A quality pipeline for an HR Policy Copilot (RAG) that starts with deterministic, offline checks and adds schema validation, security red-teaming, semantic evaluation, guardrails, drift, performance, and cost gates. Includes ADRs. |
+| [conductor-sample-app](https://github.com/sheshisheri-hi/conductor-sample-app) | **A controlled test target for agent-driven remediation.** A sample app with intentional security and code-quality findings, used to test how Conductor agents analyze issues, plan fixes, and open PRs. Not for production use. |
+| [mcp-ui-app-showcase](https://github.com/sheshisheri-hi/mcp-ui-app-showcase) | **Where the user interface should live in AI apps.** An MCP Apps reference implementation with multi-server orchestration, plus guidance on choosing between in-chat UI, headless tools, and a full web application. |
+| [token-optimizer](https://github.com/sheshisheri-hi/token-optimizer) | **Controlling the cost of AI coding agents.** A toolkit (Copilot Slim) that trims verbose tool output and always-on context before it reaches the model in Cursor and GitHub Copilot. |
+| [agent-harbor](https://github.com/sheshisheri-hi/agent-harbor) | **Identity and control for agents that take actions.** An educational security control plane with identity, namespaces, an RBAC gateway, audit trails, and a kill switch, shown on a fictional insurance-claims workflow. |
+
+### Other public reference implementations
+
+| Repo | Architectural problem it explores |
+|------|-----------------------------------|
+| [jev-vs-llm-stock-policy](https://github.com/sheshisheri-hi/jev-vs-llm-stock-policy) | **Model judgment vs. deterministic rules.** Compares free-form LLM answers with typed decisions on the same order-policy tickets, while hard rules in code keep the final say. |
+| [evar-admit](https://github.com/sheshisheri-hi/evar-admit) | **Admitting only conclusions the evidence supports.** A reference implementation of an evidence-validated admission gate for reasoning over long documents. |
+| [mcp-meta-gate-showcase](https://github.com/sheshisheri-hi/mcp-meta-gate-showcase) | **Audit is not authorization.** An MCP server gate that separates audit context from proof of an approved channel, and returns structured denials. |
+| [mcp-call-attestation-lite](https://github.com/sheshisheri-hi/mcp-call-attestation-lite) | **Proving which tool call actually ran.** Pins the tool menu, attests each call, and keeps a hash-linked audit trail for MCP tool calls. |
+| [mcp-atsa-admission](https://github.com/sheshisheri-hi/mcp-atsa-admission) | **Deciding which tool servers an agent may trust.** Verifies a signed clearance before an MCP server is admitted, separately from per-tool authorization. |
+| [mcp-discovery-sanitizer](https://github.com/sheshisheri-hi/mcp-discovery-sanitizer) | **Not trusting discovery data by default.** Filters poisoned or oversized MCP discovery responses before agents treat them as instructions. |
+| [practical-ai-search-data-architecture](https://github.com/sheshisheri-hi/practical-ai-search-data-architecture) | **Choosing AI-ready search and data stores.** A book draft that compares options, includes "when not to use a vector database," and gives decision playbooks by organization size. |
 
 More on my profile: [github.com/sheshisheri-hi](https://github.com/sheshisheri-hi) · personal site: [sheshisheri-hi.github.io](https://sheshisheri-hi.github.io/)
 
@@ -90,8 +114,8 @@ More on my profile: [github.com/sheshisheri-hi](https://github.com/sheshisheri-h
 - **GitHub:** [github.com/sheshisheri-hi](https://github.com/sheshisheri-hi)
 - **Site:** [sheshisheri-hi.github.io](https://sheshisheri-hi.github.io/)
 
-Happy to talk cloud modernization, production architecture, security, and operability.
+Happy to talk about cloud and AI architecture decisions, when AI is and isn't the right answer, governance, security, and getting from pilot to production.
 
 ---
 
-<sub>Polyglot · always learning · cloud + security + architecture</sub>
+<sub>Architect for cloud and AI · decisions and trade-offs · secure, operable, production-ready</sub>
